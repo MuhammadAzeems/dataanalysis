@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Albania HDR 2010 — Development Intelligence</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: { 50:'#eff6ff', 500:'#3b82f6', 600:'#2563eb', 700:'#1d4ed8', 900:'#0f172a' },
+          },
+          animation: {
+            'fade-in': 'fadeIn .4s ease-out',
+            'slide-up': 'slideUp .5s ease-out',
+            'pulse-soft': 'pulseSoft 2s ease-in-out infinite',
+          },
+          keyframes: {
+            fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+            slideUp: { '0%': { opacity: '0', transform: 'translateY(12px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+            pulseSoft: { '0%,100%': { opacity: '1' }, '50%': { opacity: '.7' } },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 99px; }
+    .dark ::-webkit-scrollbar-thumb { background: #475569; }
+    .glass { background: rgba(255,255,255,.72); backdrop-filter: blur(12px); }
+    .dark .glass { background: rgba(15,23,42,.82); }
+    .gradient-hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 40%, #6366f1 100%);
+    }
+    .dark .gradient-hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #312e81 100%);
+    }
+    .card-shine {
+      background: linear-gradient(135deg, rgba(255,255,255,.9), rgba(255,255,255,.7));
+    }
+    .dark .card-shine {
+      background: linear-gradient(135deg, rgba(30,41,59,.9), rgba(15,23,42,.8));
+    }
+    .sidebar-gradient { background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%); }
+    .nav-glow { box-shadow: 0 0 20px rgba(59,130,246,.35); }
+    .kpi-glow:hover { box-shadow: 0 8px 30px rgba(59,130,246,.12); transform: translateY(-2px); }
+    .page-enter { animation: slideUp .45s ease-out; }
+  </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-300">
+  <div id="root"></div>
+  <div id="error-box" class="hidden fixed inset-0 bg-red-50/90 flex items-center justify-center p-8 z-[9999]">
+    <pre id="error-text" class="text-red-700 text-sm bg-white p-6 rounded-2xl shadow-2xl max-w-2xl overflow-auto"></pre>
+  </div>
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>

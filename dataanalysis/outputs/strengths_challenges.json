@@ -1,0 +1,23 @@
+{
+  "strengths": [
+    "EU candidate status achieved in 2009",
+    "Visa-free regime finalized soon",
+    "Poverty declined with positive trend in human development indicators",
+    "Business promotion and government services progress noted",
+    "Human development agenda advanced",
+    "Capacity development critical for EU accession and long-term sustainability",
+    "Systemic perspective on capacity assets and gaps provided by the report",
+    "Albania's middle-income status achieved after nearly twenty years of transition"
+  ],
+  "challenges": [
+    "Need for stronger efforts to reform public administration",
+    "Insufficient attention paid to EU integration implementation and capacity development activities",
+    "Capacity challenges hindered Albania's integration process",
+    "Institutional capacities needed to make laws, regulations, and institutions work",
+    "Civil service staffing and equipping a challenge",
+    "Development of necessary capacities for smoothly functioning public administration system",
+    "Systemic, organizational, and human resource capacity needs required to meet EU accession standards",
+    "Capacity development critical but not systematically analyzed in the past"
+  ],
+  "extractor_model": "llama3.1:latest"
+}

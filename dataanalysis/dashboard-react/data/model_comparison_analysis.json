@@ -1,0 +1,23 @@
+{
+  "task": "numerical_indicators",
+  "most_stable_model": "llama3.1:latest",
+  "richest_thematic_model": "phi3:mini",
+  "accuracy_vs_verbosity": {
+    "llama3.1:latest": {
+      "accuracy_score": 4,
+      "verbosity_score": 4,
+      "notes": "Provides a good balance between accuracy and verbosity."
+    },
+    "mistral:latest": {
+      "accuracy_score": 2,
+      "verbosity_score": 2,
+      "notes": "Does not provide the required indicators."
+    },
+    "phi3:mini": {
+      "accuracy_score": 3,
+      "verbosity_score": 5,
+      "notes": "Provides additional thematic data but may be less accurate in some cases."
+    }
+  },
+  "summary": "The llama3.1:latest model is the most stable and accurate, providing all required indicators with a good balance between accuracy and verbosity. The phi3:mini model offers richer thematic outputs but may have slightly lower accuracy in some cases due to its higher verbosity."
+}

@@ -1,0 +1,314 @@
+{
+  "extractor_model": "llama3.1:latest",
+  "chunks_analysed": 20,
+  "theme_distribution": {
+    "education": 1,
+    "health": 1,
+    "inequality": 6,
+    "economy": 15,
+    "gender": 2,
+    "climate": 0,
+    "employment": 6
+  },
+  "chunk_details": [
+    {
+      "chunk_id": 0,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 1,
+        "economy": 0,
+        "gender": 0,
+        "climate": 0,
+        "employment": 0
+      },
+      "evidence": {
+        "theme_name": "Poverty and Exclusion in Albania"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 0,
+        "economy": 0,
+        "gender": 0,
+        "climate": 0,
+        "employment": 0
+      },
+      "evidence": {}
+    },
+    {
+      "chunk_id": 2,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 0,
+        "economy": 1,
+        "gender": 1,
+        "climate": 0,
+        "employment": 0
+      },
+      "evidence": {
+        "theme_name": "The report makes use of data from Living Standards Measurement Survey 2008 to calculate the new human development indicators—Human Development Index (HDI), Human Poverty Index (HPI), Gender-related Development Index (GDI) and Gender Empowerment Measure (GEM)."
+      }
+    },
+    {
+      "chunk_id": 3,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 0,
+        "economy": 1,
+        "gender": 1,
+        "climate": 0,
+        "employment": 0
+      },
+      "evidence": {
+        "theme_name": "Important contributions were also provided by Enno Bozdo (Deputy Minister of Economy, Trade and Energy),"
+      }
+    },
+    {
+      "chunk_id": 4,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 0,
+        "economy": 1,
+        "gender": 0,
+        "climate": 0,
+        "employment": 0
+      },
+      "evidence": {
+        "economy": "However, as has been the case with other EU accession countries, experience shows that it is one thing to pass laws, introduce new regulations or to set up new institutions—as critical as these are to national development and EU integration processes—but quite another to make them work through developing the needed institutional capacities,"
+      }
+    },
+    {
+      "chunk_id": 5,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 0,
+        "economy": 1,
+        "gender": 0,
+        "climate": 0,
+        "employment": 1
+      },
+      "evidence": {
+        "theme_name": "The definition is neither especially new nor unique, as it derives from established management practices in such areas as strategic management, change management, organizational development and to a large extent traditional approaches to institutional strengthening."
+      }
+    },
+    {
+      "chunk_id": 6,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 0,
+        "economy": 1,
+        "gender": 0,
+        "climate": 0,
+        "employment": 0
+      },
+      "evidence": {
+        "theme_name": "an economy grows and a society is engaged in the democratic process"
+      }
+    },
+    {
+      "chunk_id": 7,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 0,
+        "economy": 1,
+        "gender": 0,
+        "climate": 0,
+        "employment": 0
+      },
+      "evidence": {
+        "theme_name": "The main macroeconomic and human development indicators are strong."
+      }
+    },
+    {
+      "chunk_id": 8,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 0,
+        "economy": 1,
+        "gender": 0,
+        "climate": 0,
+        "employment": 1
+      },
+      "evidence": {
+        "theme_name": "The approval of the PAR strategy demonstrates the renewed commitment to this reform area by the new government."
+      }
+    },
+    {
+      "chunk_id": 9,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 0,
+        "economy": 1,
+        "gender": 0,
+        "climate": 0,
+        "employment": 1
+      },
+      "evidence": {
+        "theme_name": "The relatively high turnover rates in the civil service would tend to dampen the effects of training, perhaps rendering training investments as sunk costs if such training is not put to practical use."
+      }
+    },
+    {
+      "chunk_id": 10,
+      "theme_counts": {
+        "education": 1,
+        "health": 0,
+        "inequality": 0,
+        "economy": 0,
+        "gender": 0,
+        "climate": 0,
+        "employment": 0
+      },
+      "evidence": {
+        "education": "computer literacy and ICT programmes are being introduced into the educational sector"
+      }
+    },
+    {
+      "chunk_id": 11,
+      "theme_counts": {
+        "education": 0,
+        "health": 1,
+        "inequality": 1,
+        "economy": 1,
+        "gender": 0,
+        "climate": 0,
+        "employment": 1
+      },
+      "evidence": {
+        "theme_name": "Challenges related to social inclusion are intimately linked to Albania’s longer-term economic and social development goals, which are part of most of the sectoral and crosscutting strategies reflected in NSDI (e.g. health, education, labour market, social security, pensions, child care, social services, etc.)."
+      }
+    },
+    {
+      "chunk_id": 12,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 0,
+        "economy": 1,
+        "gender": 0,
+        "climate": 0,
+        "employment": 1
+      },
+      "evidence": {
+        "theme_name": "The absorptive capacity of the public administration and the civil service remains constrained."
+      }
+    },
+    {
+      "chunk_id": 13,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 0,
+        "economy": 1,
+        "gender": 0,
+        "climate": 0,
+        "employment": 0
+      },
+      "evidence": {
+        "economy": "IMF tells Albania to cut deficit, sees 2010 growth"
+      }
+    },
+    {
+      "chunk_id": 14,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 1,
+        "economy": 0,
+        "gender": 0,
+        "climate": 0,
+        "employment": 1
+      },
+      "evidence": {
+        "theme_name": "With respect to social inclusion, the next version of SIS should be based on a systems-wide and strategic approach..."
+      }
+    },
+    {
+      "chunk_id": 15,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 0,
+        "economy": 1,
+        "gender": 0,
+        "climate": 0,
+        "employment": 0
+      },
+      "evidence": {
+        "theme_name": "Other economic standards being met include those associated with a functioning market economy"
+      }
+    },
+    {
+      "chunk_id": 16,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 1,
+        "economy": 0,
+        "gender": 0,
+        "climate": 0,
+        "employment": 0
+      },
+      "evidence": {
+        "theme_name": "social and economic justice, and social security"
+      }
+    },
+    {
+      "chunk_id": 17,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 1,
+        "evidence": {
+          "theme_name": "EU integration readiness assessments"
+        },
+        "economy": 1,
+        "gender": 0,
+        "climate": 0,
+        "employment": 0
+      }
+    },
+    {
+      "chunk_id": 18,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 1,
+        "economy": 1,
+        "gender": 0,
+        "climate": 0,
+        "employment": 0
+      },
+      "evidence": {
+        "inequality": "The prime indicators of effective state capacity would be how national policies are made, how services are delivered, how markets are developed, how justice and security are provided, and how the rights of all people are protected.",
+        "economy": "Where this is done well, where the largest number of people benefit over time from development, when an economy grows and a society is engaged in the democratic process and feels secure"
+      }
+    },
+    {
+      "chunk_id": 19,
+      "theme_counts": {
+        "education": 0,
+        "health": 0,
+        "inequality": 0,
+        "economy": 1,
+        "gender": 0,
+        "climate": 0,
+        "employment": 0
+      },
+      "evidence": {
+        "theme_name": "Capacity development is at the centre of human development. It is the individual that is at the core of social and economic development."
+      }
+    }
+  ]
+}

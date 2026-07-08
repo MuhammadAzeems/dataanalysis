@@ -1,0 +1,81 @@
+{
+  "trends": [
+    {
+      "name": "Human Development Index (HDI) over time",
+      "metric": "HDI value",
+      "unit": "index",
+      "data_points": [
+        {
+          "year": 1995,
+          "value": 0.771,
+          "region": "Total"
+        },
+        {
+          "year": 2002,
+          "value": 0.787,
+          "region": "Total"
+        }
+      ],
+      "plottable": true,
+      "chart_type": "line"
+    },
+    {
+      "name": "Poverty rates in Albania",
+      "metric": "poverty rate",
+      "unit": "percent",
+      "data_points": [
+        {
+          "year": 2002,
+          "value": 0.771,
+          "region": "Total"
+        },
+        {
+          "year": 2005,
+          "value": 0.787,
+          "region": "Total"
+        }
+      ],
+      "plottable": true,
+      "chart_type": "bar"
+    },
+    {
+      "name": "Albania's progress in human development",
+      "metric": "human development indicators",
+      "unit": "index",
+      "data_points": [
+        {
+          "year": 1995,
+          "value": 0.771,
+          "region": "Total"
+        },
+        {
+          "year": 2002,
+          "value": 0.787,
+          "region": "Total"
+        }
+      ],
+      "plottable": true,
+      "chart_type": "line"
+    },
+    {
+      "name": "EU integration milestones",
+      "metric": "milestone achievement",
+      "unit": "year",
+      "data_points": [
+        {
+          "year": 2009,
+          "value": "EU candidate status",
+          "region": "Total"
+        },
+        {
+          "year": 2010,
+          "value": "visa free regime finalized",
+          "region": "Total"
+        }
+      ],
+      "plottable": true,
+      "chart_type": "bar"
+    }
+  ],
+  "extractor_model": "llama3.1:latest"
+}

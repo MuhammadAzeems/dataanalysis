@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+.card {
+  @apply bg-white rounded-xl shadow-card border border-slate-100 p-5;
+}
+
+.kpi-card {
+  @apply bg-white rounded-xl shadow-card border border-slate-100 p-4 flex flex-col gap-1 transition hover:shadow-md hover:-translate-y-0.5;
+}
+
+.sidebar-link {
+  @apply flex items-center gap-3 px-4 py-2.5 rounded-lg text-sm font-medium transition-colors cursor-pointer;
+}
+
+.sidebar-link-active {
+  @apply bg-blue-600 text-white;
+}
+
+.sidebar-link-inactive {
+  @apply text-slate-300 hover:bg-slate-800 hover:text-white;
+}
+
+.badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.badge-green { @apply bg-emerald-100 text-emerald-700; }
+.badge-amber { @apply bg-amber-100 text-amber-700; }
+.badge-blue { @apply bg-blue-100 text-blue-700; }
+
+.chart-tooltip {
+  @apply bg-slate-900 text-white text-xs rounded-lg px-3 py-2 shadow-lg border border-slate-700;
+}

@@ -1,0 +1,26 @@
+{
+  "country": "Albania",
+  "report_year": 2010,
+  "indicators": {
+    "hdi_value": null,
+    "hdi_rank": null,
+    "life_expectancy_years": 76.4,
+    "expected_years_schooling": 10.6,
+    "mean_years_schooling": 9.3,
+    "gni_per_capita_ppp_usd": 4300,
+    "population": 3570000,
+    "hpi1": null,
+    "literacy_rate_percent": 97.5,
+    "enrolment_rate_percent": 99
+  },
+  "regional_hdi": [
+    {
+      "region": "Tirana",
+      "hdi_2008": 0.819,
+      "hdi_2005": 0.787,
+      "hdi_2002": 0.771
+    }
+  ],
+  "source_note": "NHDR Albania 2010",
+  "extractor_model": "llama3.1:latest"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "chapter": "Executive Summary",
+    "summary": "Albania has made progress in EU integration, but faces significant capacity challenges in public administration. Assessments highlight the need for stronger efforts to reform and improve the system of public administration. A comprehensive understanding of capacity development is required to meet short-term policy priorities and longer-term economic and human development goals.",
+    "word_count": 51,
+    "extractor_model": "llama3.1:latest"
+  },
+  {
+    "chapter": "1.0 INTRODUCTION",
+    "summary": "This chapter introduces the focus of the National Human Development Report (NHDR) on capacity development in public administration for EU integration and national development goals. It highlights the need for a comprehensive understanding of capacity development, beyond just staffing and training of civil servants. The report aims to identify key capacity development priorities and provide new approaches to achieve tangible and sustainable results.",
+    "word_count": 63,
+    "extractor_model": "llama3.1:latest"
+  },
+  {
+    "chapter": "2.0 CAPACITY DEVELOPMENT CONTEXT",
+    "summary": "The chapter defines capacity development as the process of obtaining, strengthening, and maintaining capabilities to achieve national development objectives. It emphasizes the importance of inter-linkages between systems, institutional, and individual levels, and the need for a multidimensional approach to capacity development. The UNDP approach highlights the need for sound methods in assessing capacities, building on existing strengths, and driving internal ownership and change management.",
+    "word_count": 64,
+    "extractor_model": "llama3.1:latest"
+  },
+  {
+    "chapter": "3.0 REFORMING PUBLIC ADMINISTRATION",
+    "summary": "The main challenge to implementing government strategies in Albania is a significant gap between political vision and executive ability, due to insufficient administrative capacity. A well-qualified and professional public administration is needed to implement reforms crucial to EU integration. The National Plan for the Implementation of the Stabilisation and Association Agreement (NPISAA) lists hundreds of activities related to building administrative capacity, but lacks a clear set of nationally ranked priorities.",
+    "word_count": 70,
+    "extractor_model": "llama3.1:latest"
+  },
+  {
+    "chapter": "4.0 SOCIAL INCLUSION",
+    "summary": "Social inclusion is a stated objective of the European Union and Albania's accession to the EU makes it a pressing priority. Despite economic growth, disparities persist among regions and growth has not been effective in creating sufficient jobs. The global financial crisis may reverse poverty trends and increase the risk of social exclusion, testing Albania's government to make contingency plans and prioritize budget allocations.",
+    "word_count": 64,
+    "extractor_model": "llama3.1:latest"
+  },
+  {
+    "chapter": "5.0 CONCLUSIONS AND RECOMMENDATIONS",
+    "summary": "The chapter highlights the risks to national development and EU integration due to existing capacity gaps in public administration. It emphasizes the need for a clear, specific, and consolidated set of capacity development priorities linked to EU integration and national development processes. The report recommends adopting a system-wide approach to capacity development, integrating PAR with EU integration, and developing implementation plans based on detailed capacity assessments.",
+    "word_count": 66,
+    "extractor_model": "llama3.1:latest"
+  },
+  {
+    "chapter": "ANNEX 1",
+    "summary": "The chapter presents human development indicators for Albania in 2008, comparing them to 2005 and 2002. The Human Development Index (HDI) improved from 0.787 in 2005 to 0.819 in 2008, ranking Albania among countries with a high level of HDI. The Human Poverty Index-1 (HPI-1) decreased significantly, indicating progress in reducing poverty and improving living standards. The Gender-related Development Index (GDI) also improved, reflecting increased participation of women in education and economic life.",
+    "word_count": 73,
+    "extractor_model": "llama3.1:latest"
+  },
+  {
+    "chapter": "ANNEX 2",
+    "summary": "This annex lists numerous documents consulted for the National Human Development Report 2010, including reports from the European Commission, Government of Albania, UNDP, and other organizations. The list covers various topics such as social inclusion, EU integration, public administration reform, and human resources development.",
+    "word_count": 44,
+    "extractor_model": "llama3.1:latest"
+  }
+]

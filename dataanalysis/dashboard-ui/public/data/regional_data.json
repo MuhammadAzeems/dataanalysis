@@ -1,0 +1,156 @@
+{
+  "regional_hdi": [
+    {
+      "region": "Tirana",
+      "year": 2002,
+      "hdi": 0.771
+    },
+    {
+      "region": "Tirana",
+      "year": 2005,
+      "hdi": 0.787
+    },
+    {
+      "region": "Tirana",
+      "year": 2008,
+      "hdi": 0.819
+    },
+    {
+      "region": "Coast",
+      "year": 2002,
+      "hdi": 0.798
+    },
+    {
+      "region": "Coast",
+      "year": 2005,
+      "hdi": 0.759
+    },
+    {
+      "region": "Coast",
+      "year": 2008,
+      "hdi": 0.794
+    },
+    {
+      "region": "Central",
+      "year": 2002,
+      "hdi": 0.725
+    },
+    {
+      "region": "Central",
+      "year": 2005,
+      "hdi": 0.769
+    },
+    {
+      "region": "Central",
+      "year": 2008,
+      "hdi": 0.81
+    },
+    {
+      "region": "Mountainous",
+      "year": 2002,
+      "hdi": 0.632
+    },
+    {
+      "region": "Mountainous",
+      "year": 2005,
+      "hdi": 0.759
+    },
+    {
+      "region": "Mountainous",
+      "year": 2008,
+      "hdi": 0.794
+    },
+    {
+      "region": "Total",
+      "year": 2002,
+      "hdi": 0.771
+    },
+    {
+      "region": "Total",
+      "year": 2005,
+      "hdi": 0.787
+    },
+    {
+      "region": "Total",
+      "year": 2008,
+      "hdi": 0.819
+    }
+  ],
+  "regional_hpi": [
+    {
+      "region": "Tirana",
+      "year": 2002,
+      "hpi1": 6.65
+    },
+    {
+      "region": "Tirana",
+      "year": 2005,
+      "hpi1": 5.53
+    },
+    {
+      "region": "Tirana",
+      "year": 2008,
+      "hpi1": 4.5
+    },
+    {
+      "region": "Coast",
+      "year": 2002,
+      "hpi1": 15.22
+    },
+    {
+      "region": "Coast",
+      "year": 2005,
+      "hpi1": 14.09
+    },
+    {
+      "region": "Coast",
+      "year": 2008,
+      "hpi1": 10.5
+    },
+    {
+      "region": "Central",
+      "year": 2002,
+      "hpi1": 18.29
+    },
+    {
+      "region": "Central",
+      "year": 2005,
+      "hpi1": 14.84
+    },
+    {
+      "region": "Central",
+      "year": 2008,
+      "hpi1": 11.1
+    },
+    {
+      "region": "Mountainous",
+      "year": 2002,
+      "hpi1": 19.67
+    },
+    {
+      "region": "Mountainous",
+      "year": 2005,
+      "hpi1": 15.07
+    },
+    {
+      "region": "Mountainous",
+      "year": 2008,
+      "hpi1": 10.7
+    },
+    {
+      "region": "Total",
+      "year": 2002,
+      "hpi1": 14.86
+    },
+    {
+      "region": "Total",
+      "year": 2005,
+      "hpi1": 13.4
+    },
+    {
+      "region": "Total",
+      "year": 2008,
+      "hpi1": 9.38
+    }
+  ]
+}

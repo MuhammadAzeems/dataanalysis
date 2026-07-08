@@ -1,0 +1,326 @@
+{
+  "task": "themes",
+  "model_outputs": {
+    "llama3.1:latest": {
+      "error": "Failed to parse JSON from llama3.1:latest after 3 attempts: Expecting value: line 1 column 1 (char 0)"
+    },
+    "mistral:latest": {
+      "extractor_model": "mistral:latest",
+      "chunks_analysed": 20,
+      "theme_distribution": {
+        "education": 3,
+        "health": 1,
+        "inequality": 13,
+        "economy": 16,
+        "gender": 2,
+        "climate": 0,
+        "employment": 5
+      },
+      "chunk_details": [
+        {
+          "chunk_id": 0,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 1,
+            "economy": 0,
+            "gender": 0,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "Is there such a framework? (3.3.1)"
+          }
+        },
+        {
+          "chunk_id": 1,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 1,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 1
+          },
+          "evidence": {
+            "theme_name": "Albania is now a middle income country. As official figures show, poverty has declined and human development indicators have seen a positive trend."
+          }
+        },
+        {
+          "chunk_id": 2,
+          "theme_counts": {
+            "education": 1,
+            "health": 0,
+            "inequality": 1,
+            "economy": 1,
+            "gender": 1,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "discussion on education and gender inequality is relevant to Albania’s future efforts and opportunities. The report makes use of data from Living Standards Measurement National Human Development Reports have always provided crisp Human development analysis."
+          }
+        },
+        {
+          "chunk_id": 3,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 0,
+            "economy": 0,
+            "gender": 0,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "No substantive discussion on any of the themes in this excerpt."
+          }
+        },
+        {
+          "chunk_id": 4,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 1,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "Albania has made significant progress toward European Union (EU) integration, but the process of integration has not been without significant capacity challenges."
+          }
+        },
+        {
+          "chunk_id": 5,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 1,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 1
+          },
+          "evidence": {
+            "theme_name": "inequality: 'However, the argument is made that a more comprehensive understanding of and systems-wide approach to capacity development are required if indeed Albania is to meet not only the short-term policy priorities associated with EU integration, but also the longer-term economic and human development goals of the country.'"
+          }
+        },
+        {
+          "chunk_id": 6,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 1,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "The understanding that the process is not only technical but also oftentimes political"
+          }
+        },
+        {
+          "chunk_id": 7,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 0,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "The main ingredients for successful implementation of strategies are in place and overall progress toward EU integration and national development is on track—impressive in some areas, lagging in others."
+          }
+        },
+        {
+          "chunk_id": 8,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 1,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 1
+          },
+          "evidence": {
+            "theme_name": "The main challenges faced by government in reforming the civil service lie primarily in its transition or transformation from legacy structures and practices of the past."
+          }
+        },
+        {
+          "chunk_id": 9,
+          "theme_counts": {
+            "education": 1,
+            "health": 0,
+            "inequality": 0,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 1
+          },
+          "evidence": {
+            "theme_name": "Strengthening individual capacities lies in a more strategic approach based on Human Resources Development (HRD)."
+          }
+        },
+        {
+          "chunk_id": 10,
+          "theme_counts": {
+            "education": 1,
+            "health": 0,
+            "inequality": 0,
+            "economy": 0,
+            "gender": 0,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "computer literacy and ICT programmes are being introduced into the educational sector"
+          }
+        },
+        {
+          "chunk_id": 11,
+          "theme_counts": {
+            "education": 0,
+            "health": 1,
+            "inequality": 1,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 1
+          },
+          "evidence": {
+            "theme_name": "Albania has enjoyed a high sustained rate of economic growth over the past several years, averaging about 5–6 per cent per year. While, growth has led to poverty reduction, disparities persist among regions of the country, with the mountainous areas in particular lagging behind."
+          }
+        },
+        {
+          "chunk_id": 12,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 0,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "The absorptive capacity of the public administration and the civil service remains constrained."
+          }
+        },
+        {
+          "chunk_id": 13,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 1,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "weak frameworks and supporting systems for accountability undermine government-wide monitoring and reporting obligations on strategy implementation."
+          }
+        },
+        {
+          "chunk_id": 14,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 1,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "inequality: 'Define and put in place a comprehensive managerial accountability framework for the public administration as a whole.'"
+          }
+        },
+        {
+          "chunk_id": 15,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 0,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "The process of integration has not been without significant challenges. Many assessments...reiterate the need for strengthening inter alia the performance of the civil service, policy coherence and institutional coordination, accountability, provision of and access to services, and other areas of government reform."
+          }
+        },
+        {
+          "chunk_id": 16,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 1,
+            "economy": 1,
+            "gender": 1,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "issues associated with social inclusion are addressed since the EU agenda requirements cannot be fully met without attention being paid to developing related dimensions of public administration capacity"
+          }
+        },
+        {
+          "chunk_id": 17,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 1,
+            "economy": 0,
+            "gender": 0,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "Some data sources were not available or simply out of date, while formal capacity assessments and other types of EU integration readiness assessments have not been undertaken on a routine basis by government."
+          }
+        },
+        {
+          "chunk_id": 18,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 0,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "The prime indicators of effective state capacity would be how national policies are made, how services are delivered, how markets are developed, how justice and security are provided, and how the rights of all people are protected."
+          }
+        },
+        {
+          "chunk_id": 19,
+          "theme_counts": {
+            "education": 0,
+            "health": 0,
+            "inequality": 1,
+            "economy": 1,
+            "gender": 0,
+            "climate": 0,
+            "employment": 0
+          },
+          "evidence": {
+            "theme_name": "inequality: 'Capacity development is at the centre of human development. It is the individual that is at the core of social and economic development.'"
+          }
+        }
+      ]
+    },
+    "phi3:mini": {
+      "error": "Failed to parse JSON from phi3:mini after 3 attempts: Expecting property name enclosed in double quotes: line 6 column 1 (char 77)"
+    }
+  }
+}
